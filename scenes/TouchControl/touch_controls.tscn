@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://efkqmrooo7ms"]
+
+[ext_resource type="Texture2D" uid="uid://scio7jqr0ft6" path="res://assets/images/TouchControl/left_button.png" id="1_a5i66"]
+[ext_resource type="Texture2D" uid="uid://bkg4uaiecb2l0" path="res://assets/images/TouchControl/right_button.png" id="2_mxuy6"]
+[ext_resource type="Texture2D" uid="uid://t6o0m2vcdo5k" path="res://assets/images/TouchControl/jump_button.png" id="3_qc7g3"]
+
+[node name="TouchControls" type="CanvasLayer" unique_id=1521573225]
+
+[node name="Left" type="TouchScreenButton" parent="." unique_id=1367833104]
+position = Vector2(32, 612)
+texture_normal = ExtResource("1_a5i66")
+action = "left"
+
+[node name="Right" type="TouchScreenButton" parent="." unique_id=1540294939]
+position = Vector2(140, 611)
+texture_normal = ExtResource("2_mxuy6")
+action = "right"
+
+[node name="Jump" type="TouchScreenButton" parent="." unique_id=984301422]
+position = Vector2(1104, 594)
+texture_normal = ExtResource("3_qc7g3")
+action = "jump"
