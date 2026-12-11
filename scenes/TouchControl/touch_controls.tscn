@@ -7,12 +7,12 @@
 [node name="TouchControls" type="CanvasLayer" unique_id=1521573225]
 
 [node name="Left" type="TouchScreenButton" parent="." unique_id=1367833104]
-position = Vector2(32, 612)
+position = Vector2(36, 618)
 texture_normal = ExtResource("1_a5i66")
 action = "left"
 
 [node name="Right" type="TouchScreenButton" parent="." unique_id=1540294939]
-position = Vector2(140, 611)
+position = Vector2(184, 615)
 texture_normal = ExtResource("2_mxuy6")
 action = "right"
 

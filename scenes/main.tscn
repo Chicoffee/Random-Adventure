@@ -72,4 +72,3 @@ offset_right = 40.0
 offset_bottom = 40.0
 
 [node name="TouchControls" parent="Control" unique_id=1521573225 instance=ExtResource("5_tbgi4")]
-visible = false
